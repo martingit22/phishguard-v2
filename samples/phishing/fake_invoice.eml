@@ -1,0 +1,34 @@
+Return-Path: <billing@secure-paymnet.com>
+Received: from mail.secure-paymnet.com (unknown [185.234.72.45])
+	by mx.example.com with ESMTPS id abc123
+From: "Accounts Payable" <billing@secure-paymnet.com>
+Reply-To: support@secure-paymnet-helpdesk.com
+To: victim@company.com
+Subject: Urgent: Invoice #INV-98421 Overdue - Action Required
+Date: Mon, 7 Dec 2026 09:15:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_123"
+
+------=_Part_123
+Content-Type: text/plain; charset=UTF-8
+
+Dear Customer,
+
+Our records show invoice INV-98421 is overdue.
+
+Please review and pay immediately using the secure link below:
+https://secure-paymnet.com/invoice/pay?id=98421&token=abc
+
+If you did not request this, ignore this message.
+
+Accounts Payable Team
+------=_Part_123
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Dear Customer,</p>
+<p>Our records show invoice <b>INV-98421</b> is overdue.</p>
+<p><a href="https://secure-paymnet.com/invoice/pay?id=98421&token=abc">Click here to pay now</a></p>
+<p>Accounts Payable Team</p>
+</body></html>
+------=_Part_123--

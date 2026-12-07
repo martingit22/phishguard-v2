@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard – Phishing Email Analyzer</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PhishGuard</h1>
+            <p class="subtitle">Phishing Email Analyzer • SOC Investigation Tool</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <h2>Analyze Email</h2>
+                <p class="hint">Upload a <code>.eml</code> file or paste raw email content / headers.</p>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="upload">Upload File</button>
+                    <button class="tab" data-tab="paste">Paste Content</button>
+                </div>
+
+                <div id="upload-panel" class="panel active">
+                    <form id="upload-form">
+                        <input type="file" id="email-file" name="file" accept=".eml,.txt" required>
+                        <button type="submit" class="btn primary">Analyze Email</button>
+                    </form>
+                </div>
+
+                <div id="paste-panel" class="panel">
+                    <form id="paste-form">
+                        <textarea id="raw-email" name="raw_content" rows="12" placeholder="Paste full raw email or headers here..."></textarea>
+                        <button type="submit" class="btn primary">Analyze Email</button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="results" class="results-section hidden">
+                <h2>Investigation Report</h2>
+                <div id="report-content">
+                    <pre id="analysis-result" style="margin-top: 1rem; padding: 1rem; white-space: pre-wrap; overflow-x: auto; background: #1a2332; border-radius: 6px; font-size: 0.85rem;"></pre>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>PhishGuard • Portfolio project for SOC Analyst roles • Never executes attachments or visits suspicious URLs</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
